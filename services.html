@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Услуги - MetaDoy AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="navbar">
+        <a href="index.html">Главная</a>
+        <a href="about.html">О нас</a>
+        <a href="services.html">Услуги</a>
+        <a href="contacts.html">Контакты</a>
+        <a href="support.html">Поддержка</a>
+    </div>
+
+    <div class="container">
+        <h1 style="text-align: center; padding: 60px 0;">Наши нейросетевые решения</h1>
+        
+        <div class="service-list">
+            <div class="s-card">
+                <img src="img/icons8-text-96.png" alt="">
+                <h3>Text Gen Pro</h3>
+                <p>Написание статей, постов и сложных отчетов.</p>
+            </div>
+            <div class="s-card">
+                <img src="img/icons8-art-50.png" alt="">
+                <h3>Art Master</h3>
+                <p>Генерация фотореалистичных изображений.</p>
+            </div>
+            <div class="s-card">
+                <img src="img/icons8-code-64.png" alt="">
+                <h3>Code Helper</h3>
+                <p>Автоматическое написание и поиск ошибок.</p>
+            </div>
+            <div class="s-card">
+                <img src="img/icons8-voice-50.png" alt="">
+                <h3>Voice Bot</h3>
+                <p>Озвучка текстов натуральными голосами.</p>
+            </div>
+            <div class="s-card">
+                <img src="img/icons8-vision-96.png" alt="">
+                <h3>Vision AI</h3>
+                <p>Распознавание объектов в реальном времени.</p>
+            </div>
+            <div class="s-card">
+                <img src="img/icons8-data-analysis-64.png" alt="">
+                <h3>Data Analyst</h3>
+                <p>Прогноз продаж и анализ массивов данных.</p>
+            </div>
+        </div>
+
+        <div class="prices">
+            <h3 style="margin-bottom: 20px;">Тарифные планы</h3>
+            <div class="price-row" onclick="selectPlan('Start')">
+                <div class="price-name">Start (1000 запросов)</div>
+                <div class="price-val">200 руб/мес</div>
+            </div>
+            <div class="price-row" onclick="selectPlan('Standard')">
+                <div class="price-name">Standard (5000 запросов)</div>
+                <div class="price-val">800 руб/мес</div>
+            </div>
+             <div class="price-row" onclick="selectPlan('Ultra')">
+                <div class="price-name">Maximum (10000 запросов)</div>
+                <div class="price-val">1 500 руб/мес</div>
+            </div>
+            <div class="price-row" onclick="selectPlan('Ultra')">
+                <div class="price-name">Ultra (Безлимит + 100 запросов версии plus)</div>
+                <div class="price-val">2 500 руб/мес</div>
+            </div>
+            <div class="price-row" onclick="selectPlan('Ultra')">
+                <div class="price-name">Elite (Безлимит + 1000 запросов версии plus)</div>
+                <div class="price-val">3 000 руб/мес</div>
+            </div>
+            <div class="price-row" onclick="selectPlan('Ultra')">
+                <div class="price-name">V.I.P (Безлимит + 10000 запросов версии plus)</div>
+                <div class="price-val">5 000 руб/мес</div>
+            </div>
+        </div>
+
+        <div style="text-align: center; padding: 40px 0;">
+            <button id="buyButton" onclick="processBuy()">Buy Plan</button>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>MetaDoy AI Corp 2026</p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
